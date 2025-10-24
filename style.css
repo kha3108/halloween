@@ -1,0 +1,128 @@
+/* Màu Halloween */
+:root {
+    --halloween-orange: #ff6600; /* Màu cam chính */
+    --halloween-dark: #0d0d0d; /* Nền tối chính */
+    --halloween-gray: #1a1a1a; /* Nền tối phụ */
+    --halloween-light-orange: #ffcc66; /* Màu sáng cho tiêu đề */
+}
+
+/* Ghi đè màu Bootstrap mặc định: Primary = Màu Cam */
+.btn-primary, .bg-primary, .text-primary {
+    --bs-btn-bg: var(--halloween-orange) !important;
+    --bs-btn-border-color: var(--halloween-orange) !important;
+    --bs-btn-hover-bg: #e65c00 !important;
+    --bs-btn-hover-border-color: #e65c00 !important;
+    --bs-btn-color: var(--halloween-dark) !important;
+    --bs-text-opacity: 1;
+    color: var(--halloween-light-orange) !important; /* Dùng cho text-primary */
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 102, 0, 0.5) !important;
+}
+
+
+/* Thiết lập cơ bản */
+* {
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--halloween-dark);
+}
+
+/* Kiểu dáng cho Header (Navbar) */
+#main-navbar {
+    background-color: var(--halloween-gray) !important; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Logo */
+.navbar-brand {
+    color: var(--halloween-light-orange) !important;
+    font-weight: bold;
+}
+
+.logo-img {
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+}
+
+/* Liên kết Navbar */
+.nav-link {
+    color: #f7f7f7 !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--halloween-orange) !important;
+}
+
+/* Icon Toggle Hamburger */
+.navbar-toggler {
+    border-color: var(--halloween-orange) !important;
+}
+
+.navbar-toggler-icon {
+    /* Đổi màu icon hamburger mặc định của Bootstrap sang màu cam */
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgb(255, 102, 0)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 56px; 
+    /* Dùng ảnh nền và thêm overlay đen */
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('halloween_bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+}
+
+/* Product Section */
+.product-section {
+    background-color: var(--halloween-gray);
+}
+
+.product-item {
+    background-color: #2b2b2b;
+    border: 1px solid #333;
+    transition: transform 0.3s;
+}
+
+.product-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(255, 102, 0, 0.3);
+}
+
+.product-item img {
+    width: 100px; 
+    height: 100px;
+}
+
+.signup-section {
+    background-color: var(--halloween-dark);
+}
+
+.form-control {
+    background-color: #d8ba92 !important;
+    border-color: #555 !important;
+    color: #f7f7f7 !important;
+}
+
+.form-control:focus {
+    background-color: #333 !important;
+    border-color: var(--halloween-orange) !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 102, 0, 0.25) !important;
+}
+
+.footer {
+    background-color: var(--halloween-gray);
+    border-top: 1px solid #333;
+}
+
+.text-secondary {
+    color: #cccccc !important;
+}
